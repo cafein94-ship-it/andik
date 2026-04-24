@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andik Hermawan | Calon Masinis ATT-3</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        utama: '#0F4C81',
+                        aksen: '#FFB703',
+                        gelap: '#121212',
+                        terang: '#F8F9FA'
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-balance {
+                text-wrap: balance;
+            }
+            .nav-blur {
+                background-color: rgba(18, 18, 18, 0.8);
+                backdrop-filter: blur(8px);
+            }
+        }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="bg-terang text-gelap font-sans leading-relaxed">
+
+    <!-- Navigasi -->
+    <nav class="fixed w-full top-0 left-0 z-50 shadow-md nav-blur transition-all duration-300">
+        <div class="container mx-auto px-4 md:px-8 py-3 flex justify-between items-center">
+            <a href="#" class="text-aksen text-2xl font-bold tracking-wider">ANDIK<span class="text-white">HERMAWAN</span></a>
+            
+            <div class="hidden md:flex gap-8 text-white font-medium">
+                <a href="#beranda" class="hover:text-aksen transition">Beranda</a>
+                <a href="#tentang" class="hover:text-aksen transition">Tentang Saya</a>
+                <a href="#pendidikan" class="hover:text-aksen transition">Pendidikan</a>
+                <a href="#keahlian" class="hover:text-aksen transition">Keahlian</a>
+                <a href="#kontak" class="hover:text-aksen transition">Kontak</a>
+            </div>
+
+            <button class="md:hidden text-white text-xl">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Bagian Utama / Beranda -->
+    <section id="beranda" class="min-h-screen flex items-center pt-16 bg-gradient-to-br from-utama/90 to-gelap/90 text-white">
+        <div class="container mx-auto px-4 py-12 flex flex-col md:flex-row items-center gap-8 md:gap-12">
+            <div class="md:w-2/5 text-center">
+                <div class="relative inline-block">
+                    <div class="w-64 h-64 rounded-full overflow-hidden border-8 border-aksen shadow-2xl bg-gray-200 flex items-center justify-center">
+                        <img src="https://drive.google.com/thumbnail?id=1P1y-9fB6Tly7TUh3bqzo83g2aOxujTnE&sz=w500" 
+                             alt="Andik Hermawan" 
+                             class="w-full h-full object-cover"
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/500?text=Foto+Andik+Hermawan'; this.alt='Foto tidak dapat dimuat';">
+                    </div>
+                    <span class="absolute bottom-4 right-4 bg-aksen text-gelap font-bold px-4 py-1 rounded-full text-sm shadow-lg">ATT-3</span>
+                </div>
+            </div>
+            <div class="md:w-3/5 text-center md:text-left">
+                <h2 class="text-2xl md:text-3xl font-light mb-2">Halo, Perkenalkan Saya</h2>
+                <h1 class="text-[clamp(2rem,6vw,4rem)] font-extrabold text-aksen leading-tight mb-4">ANDIK HERMAWAN</h1>
+                <p class="text-xl md:text-2xl font-semibold mb-6 opacity-90">Calon Masinis III / Ahli Teknika Tingkat 3</p>
+                <p class="text-lg mb-8 max-w-2xl text-balance opacity-80">
+                    Berasal dari Malang, Jawa Timur, dan sedang menempuh pendidikan di Banda Aceh, Aceh. Memiliki tekad kuat untuk menjadi Masinis yang handal, disiplin, dan bertanggung jawab atas keamanan serta kinerja mesin kapal.
+                </p>
+                <div class="flex flex-wrap gap-4 justify-center md:justify-start">
+                    <a href="https://wa.me/6281233254786" target="_blank" class="bg-aksen hover:bg-aksen/90 text-gelap font-bold px-8 py-3 rounded-lg transition transform hover:scale-105 shadow-lg">
+                        <i class="fa fa-whatsapp mr-2"></i> Hubungi Saya
+                    </a>
+                    <a href="#tentang" class="bg-transparent border-2 border-white hover:border-aksen hover:text-aksen font-bold px-8 py-3 rounded-lg transition">
+                        <i class="fa fa-user mr-2"></i> Lihat Profil
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Tentang Saya -->
+    <section id="tentang" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold text-utama mb-2">Tentang Saya</h2>
+                <div class="w-24 h-1 bg-aksen mx-auto rounded-full"></div>
+            </div>
+
+            <div class="max-w-4xl mx-auto bg-terang p-8 md:p-10 rounded-2xl shadow-xl border border-gray-100">
+                <p class="text-lg mb-4 text-justify">
+                    Nama lengkap saya <strong>Andik Hermawan</strong>, tempat tinggal di Malang, Jawa Timur. Saat ini saya sedang menempuh pendidikan untuk mendapatkan sertifikat keahlian <strong>Ahli Teknika Tingkat 3 (ATT-3)</strong> di lembaga pendidikan pelayaran yang ada di Banda Aceh, Aceh.
+                </p>
+                <p class="text-lg mb-6 text-justify">
+                    Sejak awal saya memiliki ketertarikan yang besar terhadap dunia permesinan dan kelautan. Saya percaya bahwa mesin adalah jantung dari sebuah kapal, dan tugas seorang Masinis adalah memastikan jantung itu selalu berdetak dengan baik, kapan pun dan di mana pun kapal berlayar.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-10">
+                    <div class="flex items-center gap-4 p-4 bg-white rounded-lg shadow-sm hover:shadow-md transition">
+                        <div class="w-12 h-12 rounded-full bg-utama/10 flex items-center justify-center text-utama text-xl">
+                            <i class="fa fa-home"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-500">Tempat Tinggal</p>
+                            <p class="font-semibold">Malang, Jawa Timur</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4 p-4 bg-white rounded-lg shadow-sm hover:shadow-md transition">
+                        <div class="w-12 h-12 rounded-full bg-utama/10 flex items-center justify-center text-utama text-xl">
+                            <i class="fa fa-graduation-cap"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-500">Tempat Sekolah</p>
+                            <p class="font-semibold">Banda Aceh, Aceh</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4 p-4 bg-white rounded-lg shadow-sm hover:shadow-md transition">
+                        <div class="w-12 h-12 rounded-full bg-utama/10 flex items-center justify-center text-utama text-xl">
+                            <i class="fa fa-ship"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-500">Jabatan Dituju</p>
+                            <p class="font-semibold">Masinis III</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-4 p-4 bg-white rounded-lg shadow-sm hover:shadow-md transition">
+                        <div class="w-12 h-12 rounded-full bg-utama/10 flex items-center justify-center text-utama text-xl">
+                            <i class="fa fa-certificate"></i>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-500">Kualifikasi</p>
+                            <p class="font-semibold">Ahli Teknika Tingkat 3</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Pendidikan -->
+    <section id="pendidikan" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold text-utama mb-2">Pendidikan & Pelatihan</h2>
+                <div class="w-24 h-1 bg-aksen mx-auto rounded-full"></div>
+            </div>
+
+            <div class="max-w-3xl mx-auto space-y-6">
+                <div class="bg-white p-6 rounded-xl shadow-md border-l-4 border-utama hover:shadow-lg transition">
+                    <h3 class="text-xl font-bold text-utama">Pendidikan ATT-3</h3>
+                    <p class="text-gray-600">Lembaga Pendidikan Pelayaran - Banda Aceh, Aceh</p>
+                    <p class="text-sm text-gray-500 mt-1">Sedang Berlangsung</p>
+                    <p class="mt-3">Mempelajari seluk-beluk mesin kapal, sistem kelistrikan, perawatan, perbaikan, serta peraturan keamanan dan keselamatan kerja di atas kapal.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-md border-l-4 border-utama hover:shadow-lg transition">
+                    <h3 class="text-xl font-bold text-utama">Pendidikan Menengah Kejuruan</h3>
+                    <p class="text-gray-600">Sekolah Menengah Kejuruan - Malang, Jawa Timur</p>
+                    <p class="text-sm text-gray-500 mt-1">Tahun Lulus: ...</p>
+                    <p class="mt-3">Memperoleh dasar-dasar pengetahuan teknik, mekanika, dan pengetahuan umum yang menjadi bekal utama untuk melanjutkan pendidikan ke jenjang yang lebih tinggi.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-md border-l-4 border-utama hover:shadow-lg transition">
+                    <h3 class="text-xl font-bold text-utama">Pelatihan Keselamatan Pelayaran</h3>
+                    <p class="text-gray-600">Sesuai Standar Internasional</p>
+                    <p class="text-sm text-gray-500 mt-1">Tahun: ...</p>
+                    <p class="mt-3">Mengikuti pelatihan wajib seperti Pertolongan Pertama, Penanggulangan Kebakaran, Keselamatan Jiwa di Laut, dan Teknik Bertahan Hidup.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Keahlian -->
+    <section id="keahlian" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,5vw,3rem)] font-bold text-utama mb-2">Keahlian Teknis</h2>
+                <div class="w-24 h-1 bg-aksen mx-auto rounded-full"></div>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">Kemampuan dan pengetahuan yang saya miliki dan terus saya asah untuk menjadi tenaga kerja yang kompeten di bidang teknik mesin kapal.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="bg-terang p-8 rounded-xl shadow-md hover:shadow-xl transition border-b-4 border-aksen">
+                    <div class="w-16 h-16 rounded-full bg-aksen/20 flex items-center justify-center text-utama text-2xl mb-4">
+                        <i class="fa fa-cogs"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Sistem Mesin Kapal</h3>
+                    <p class="text-gray-600">Memahami cara kerja, pengoperasian, dan perawatan mesin induk, mesin bantu, pompa, dan peralatan mekanik lainnya.</p>
+                </div>
+
+                <div class="bg-terang p-8 rounded-xl shadow-md hover:shadow-xl transition border-b-4 border-aksen">
+                    <div class="w-16 h-16 rounded-full bg-aksen/20 flex items-center justify-center text-utama text-2xl mb-4">
+                        <i class="fa fa-bolt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Sistem Kelistrikan</h3>
+                    <p class="text-gray-600">Mengerti rangkaian listrik, cara kerja generator, panel distribusi, pencahayaan, dan cara menangani gangguan listrik di kapal.</p>
+                </div>
+
+                <div class="bg-terang p-8 rounded-xl shadow-md hover:shadow-xl transition border-b-4 border-aksen">
+                    <div class="w-16 h-16 rounded-full bg-aksen/20 flex items-center justify-center text-utama text-2xl mb-4">
+                        <i class="fa fa-wrench"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Perawatan & Perbaikan</h3>
+                    <p class="text-gray-600">Mampu melakukan perawatan rutin, pemeriksaan berkala, dan perbaikan kerusakan ringan maupun berat pada peralatan mesin.</p>
+                </div>
